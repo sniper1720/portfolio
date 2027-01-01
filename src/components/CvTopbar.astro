@@ -1,0 +1,54 @@
+---
+import LangSwitch from "./LangSwitch.astro";
+import ThemeToggle from "./ThemeToggle.astro";
+
+interface Props {
+  lang?: "en" | "ar";
+  brandHref: string;
+  brandLabel: string;
+  navLabel: string;
+  links: { href: string; label: string }[];
+  altHref: string;
+  langLabel?: string;
+  pdfHref: string;
+  pdfLabel: string;
+}
+
+const {
+  lang = "en",
+  brandHref,
+  brandLabel,
+  navLabel,
+  links,
+  altHref,
+  langLabel,
+  pdfHref,
+  pdfLabel,
+} = Astro.props;
+---
+
+<header class="topbar">
+  <a class="topbar__brand" href={brandHref} aria-label={brandLabel}>
+    <svg class="topbar__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <rect width="32" height="32" rx="8" fill="#8fe3b2"></rect>
+      <path d="M 16.08 10.14 C 15.08 9.21 13.78 8.70 12.20 8.70 C 9.82 8.70 8.24 9.93 8.24 11.73 C 8.24 13.46 9.60 14.25 12.12 14.61 C 14.64 14.97 16.08 15.90 16.08 17.49 C 16.08 19.22 14.50 20.30 12.20 20.30 C 10.32 20.30 8.67 19.58 7.52 18.42" fill="none" stroke="#07130c" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"></path>
+      <path d="M18.5 21.5h4.5" stroke="#07130c" stroke-width="2.6" stroke-linecap="round"></path>
+      <circle cx="24" cy="9.5" r="2.4" fill="none" stroke="#8a4f0f" stroke-width="1.2"></circle>
+      <path d="M24 4.9v1.8M24 12.3v1.8M19.4 9.5h1.8M26.8 9.5h1.8" fill="none" stroke="#8a4f0f" stroke-width="1.2" stroke-linecap="round"></path>
+      <circle cx="24" cy="9.5" r="1.2" fill="#8a4f0f"></circle>
+    </svg>
+    <span>{lang === "ar" ? "جلال وكيد" : "Djalel Oukid"}</span>
+  </a>
+  <nav class="topbar__nav" aria-label={navLabel}>
+    {
+      links.map((link) => (
+        <a href={link.href}>{link.label}</a>
+      ))
+    }
+  </nav>
+  <div class="topbar__actions">
+    <LangSwitch current={lang} otherHref={altHref} label={langLabel} />
+    <ThemeToggle lang={lang} />
+    <a class="topbar__cta" href={pdfHref} target="_blank" rel="noopener">{pdfLabel}</a>
+  </div>
+</header>

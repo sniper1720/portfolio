@@ -1,0 +1,16 @@
+---
+interface Props {
+  lang?: "en" | "ar";
+}
+
+const { lang = "en" } = Astro.props;
+---
+
+<footer class="footer">
+  <div class="shell footer__inner">
+    <p>© <span data-year>2026</span> {lang === "ar" ? "جلال وكيد" : "Djalel Oukid"}</p>
+    <p class="mono">
+      {lang === "ar" ? "الجزائر" : "Algeria"} · <a href="#top">{lang === "ar" ? "أعلى ↑" : "top ↑"}</a>
+    </p>
+  </div>
+</footer>

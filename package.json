@@ -1,0 +1,25 @@
+{
+  "name": "djaleloukid-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "cf dev",
+    "build": "cf build",
+    "preview": "astro preview",
+    "check": "python3 tools/check.py",
+    "deploy": "cf deploy --prebuilt",
+    "generate-types": "cf workers types"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/cloudflare": "^15.0.1",
+    "@cloudflare/vite-plugin": "^2.0.0",
+    "astro": "7.5.8",
+    "cf": "1.4.0",
+    "typescript": "^6.0.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261217.1": true
+  }
+}

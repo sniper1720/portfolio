@@ -1,0 +1,36 @@
+---
+import "../styles/cv.css";
+
+interface Props {
+  title: string;
+  description: string;
+  canonical: string;
+  lang?: "en" | "ar";
+  htmlClass?: string;
+}
+
+const { title, description, canonical, lang = "en", htmlClass = "" } = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang} dir={lang === "ar" ? "rtl" : undefined} class={htmlClass || undefined}>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{title}</title>
+    <meta name="description" content={description}>
+    <meta name="author" content="Djalel Oukid">
+    <meta name="color-scheme" content="light dark">
+    <script is:inline src="/theme-init.js"></script>
+    <link rel="icon" href="/assets/favicon.ico" sizes="16x16 32x32">
+    <link rel="canonical" href={canonical}>
+    <link rel="alternate" hreflang="en" href="/cv/">
+    <link rel="alternate" hreflang="ar" href="/ar/cv/">
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{lang === "ar" ? "تخطَّ إلى المحتوى" : "Skip to content"}</a>
+    <slot />
+    <script is:inline src="/main.js" defer></script>
+  </body>
+</html>

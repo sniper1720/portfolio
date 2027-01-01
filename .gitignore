@@ -1,0 +1,16 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.log
+
+# Build output and dependencies
+dist/
+.astro/
+node_modules/
+
+# Cloudflare local state
+.cloudflare/
+
+# Local secrets
+.dev.vars*
+.env*

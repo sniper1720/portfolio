@@ -1,0 +1,227 @@
+---
+export const prerender = true;
+import CvBase from "../../../layouts/CvBase.astro";
+import CvTopbar from "../../../components/CvTopbar.astro";
+import { Image } from "astro:assets";
+import portrait from "../../../assets/portrait.jpg";
+
+const title = "جلال وكيد · السيرة الذاتية";
+const description = "السيرة الذاتية لجلال وكيد: مدرّس علوم، متخصص في التقنيات الحيوية الدقيقة، كاتب لينكس، ومطوّر مفتوح المصدر.";
+const canonical = "https://www.djaleloukid.com/ar/cv/";
+---
+
+<CvBase
+  title={title}
+  description={description}
+  canonical={canonical}
+  lang="ar"
+  htmlClass="ar-cv"
+>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <CvTopbar
+  lang="ar"
+  brandHref="/ar/"
+  brandLabel="جلال وكيد، العودة إلى الموقع"
+  navLabel="أقسام السيرة"
+  links={[
+    { href: "#cv-profile", label: "نبذة" },
+    { href: "#cv-experience", label: "الخبرة" },
+    { href: "#cv-education", label: "التعليم" },
+    { href: "#cv-skills", label: "المهارات" },
+    { href: "#cv-publication", label: "المنشورات" },
+    { href: "/ar/publications/", label: "كل المنشورات" },
+  ]}
+  altHref="/cv/"
+  langLabel="اللغة"
+  pdfHref="/assets/Djalel-Oukid-CV-ar.pdf"
+  pdfLabel="فتح PDF"
+/>
+
+  <main class="cv-shell" id="main" tabindex="-1">
+    <section class="cv-hero" aria-labelledby="cv-name">
+      <div class="cv-hero__copy">
+        <h1 id="cv-name">جلال وكيد<span>.</span></h1>
+        <p class="cv-hero__role">مدرّس علوم، كاتب في مجال لينكس، ومطوّر برمجيات مفتوحة المصدر.</p>
+        <p class="cv-hero__intro">أُدرّس العلوم في معسكر، وأكتب عن لينكس منذ 2014، وأبني أدوات مفتوحة المصدر صغيرة لسطح المكتب.</p>
+        <ul class="cv-hero__contact mono">
+          <li><a href="mailto:contact@djaleloukid.com" dir="ltr">contact@djaleloukid.com</a></li>
+          <li>الجزائر</li>
+        </ul>
+        <div class="cv-hero__actions">
+          <a class="btn btn--primary" href="/assets/Djalel-Oukid-CV-ar.pdf" target="_blank" rel="noopener">
+            فتح PDF
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2v8m0 0 3-3m-3 3L5 7M3 13h10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="/ar/">العودة إلى الموقع</a>
+        </div>
+      </div>
+
+      <figure class="cv-hero__photo">
+        <Image src={portrait} alt="صورة جلال وكيد." loading="eager" fetchpriority="high" />
+        <figcaption class="mono">sniper1720</figcaption>
+      </figure>
+    </section>
+
+    <div class="cv-body">
+      <aside class="cv-rail">
+        <section class="cv-section" id="cv-profile">
+          <h2 class="cv-section__title mono">نبذة</h2>
+          <p>مدرّس علوم ومتخصص في التقنيات الحيوية الدقيقة، يمارس التدريس منذ 2017. مؤسس ومحرر Linux-Tech&More، مدونة لينكس مستقلة تعمل منذ 2014، ومطوّر مفتوح المصدر يبني أدوات سطح مكتب صغيرة بـ Rust وQML. ماجستير في التقنيات الحيوية الدقيقة، وتكوين دكتوراه جارٍ.</p>
+        </section>
+
+        <section class="cv-section" id="cv-skills">
+          <h2 class="cv-section__title mono">المهارات</h2>
+          <dl class="cv-skills">
+            <div>
+              <dt>العلوم</dt>
+              <dd>التدريس، المناهج، تبسيط العلوم</dd>
+            </div>
+            <div>
+              <dt>لينكس</dt>
+              <dd>Arch Linux، Hyprland، الصدفة، إدارة الأنظمة</dd>
+            </div>
+            <div>
+              <dt>البرمجة</dt>
+              <dd>Rust، Qt / QML، Bash، HTML / CSS، Git، C++</dd>
+            </div>
+            <div>
+              <dt>الكتابة</dt>
+              <dd>الكتابة التقنية، التوثيق، التحرير</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="cv-section" id="cv-languages">
+          <h2 class="cv-section__title mono">اللغات</h2>
+          <ul class="cv-languages">
+            <li><span>العربية</span><span class="mono">اللغة الأم</span></li>
+            <li><span>الإنجليزية</span><span class="mono">بطلاقة</span></li>
+            <li><span>الفرنسية</span><span class="mono">بطلاقة</span></li>
+          </ul>
+        </section>
+
+        <section class="cv-section" id="cv-links">
+          <h2 class="cv-section__title mono">روابط</h2>
+          <ul class="cv-links mono" dir="ltr">
+            <li><a href="https://github.com/sniper1720">github.com/sniper1720</a></li>
+            <li><a href="https://www.linkedin.com/in/djaleloukid">linkedin.com/in/djaleloukid</a></li>
+            <li><a href="https://linuxtechmore.com">linuxtechmore.com</a></li>
+            <li><a href="https://www.youtube.com/linuxtechmore">youtube.com/linuxtechmore</a></li>
+          </ul>
+        </section>
+      </aside>
+
+      <div class="cv-main">
+        <section class="cv-section" id="cv-experience">
+          <h2 class="cv-section__title mono">الخبرة</h2>
+          <ol>
+            <li class="cv-item">
+              <div class="cv-item__head">
+                <h3>مدرّس علوم</h3>
+                <span class="cv-item__when mono">2017 إلى الآن</span>
+              </div>
+              <p class="cv-item__org">وزارة التربية الوطنية، الجزائر</p>
+              <p>تدريس العلوم في المدرسة العمومية الجزائرية. التخطيط للدروس وتقديمها، تقييم أعمال الطلبة، والتكيّف مع أساليب التعلّم المختلفة.</p>
+            </li>
+            <li class="cv-item">
+              <div class="cv-item__head">
+                <h3>المؤسس والمحرر</h3>
+                <span class="cv-item__when mono">2014 إلى الآن</span>
+              </div>
+              <p class="cv-item__org" lang="en">Linux-Tech&amp;More</p>
+              <p>الكتابة والتحرير والنشر: دروس ومراجعات وأخبار لينكس باللغة الإنجليزية. إدارة قناة يوتيوب وصيانة الموقع.</p>
+            </li>
+            <li class="cv-item">
+              <div class="cv-item__head">
+                <h3>مدرّس خصوصي وكاتب دراسات حالة</h3>
+                <span class="cv-item__when mono">2019 إلى 2023</span>
+              </div>
+              <p class="cv-item__org" lang="en">Oboulo International</p>
+              <p>إعداد أكثر من 25 دراسة حالة ووثيقة للطلبة والمهنيين.</p>
+            </li>
+            <li class="cv-item">
+              <div class="cv-item__head">
+                <h3>متدرب في التحليل الطبي</h3>
+                <span class="cv-item__when mono">2015</span>
+              </div>
+              <p class="cv-item__org" lang="en">Meslem Tayeb Hospital</p>
+              <p>تدريب عملي في مختبر المستشفى، مارس وأبريل 2015.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="cv-section" id="cv-education">
+          <h2 class="cv-section__title mono">التعليم</h2>
+          <ul class="cv-edu">
+            <li>
+              <div class="cv-item__head">
+                <h3>تكوين دكتوراه في التقنيات الحيوية الدقيقة</h3>
+                <span class="cv-item__when mono">2019 إلى الآن</span>
+              </div>
+              <p class="cv-item__org">جامعة مصطفى اسطمبولي، معسكر</p>
+            </li>
+            <li>
+              <div class="cv-item__head">
+                <h3>ماجستير في التقنيات الحيوية الدقيقة</h3>
+                <span class="cv-item__when mono">2012 إلى 2015</span>
+              </div>
+              <p class="cv-item__org">جامعة مصطفى اسطمبولي، معسكر</p>
+            </li>
+            <li>
+              <div class="cv-item__head">
+                <h3>ليسانس في علم الأحياء الدقيقة</h3>
+                <span class="cv-item__when mono">2012 إلى 2015</span>
+              </div>
+              <p class="cv-item__org">جامعة مصطفى اسطمبولي، معسكر</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="cv-section" id="cv-projects">
+          <h2 class="cv-section__title mono">المشاريع</h2>
+          <ul class="cv-projects">
+            <li>
+              <p class="cv-projects__name">Khushu <span class="mono">Rust</span></p>
+              <p>تطبيق شامل للمسلمين على لينكس: أوقات الصلاة، القرآن، والقبلة.</p>
+            </li>
+            <li>
+              <p class="cv-projects__name">HyprLTM-Net <span class="mono">Shell</span></p>
+              <p>مدير شبكة خفيف بواجهة Rofi لـ Hyprland: واي فاي، إيثرنت، وVPN.</p>
+            </li>
+            <li>
+              <p class="cv-projects__name">Mawaqit <span class="mono">Rust</span></p>
+              <p>أوقات الصلاة لمكتبة Rust، مع دعم المناطق ذات خطوط العرض العالية والقطبين.</p>
+            </li>
+          </ul>
+          <p class="cv-projects__more mono" dir="ltr"><a href="https://github.com/sniper1720">More at github.com/sniper1720</a></p>
+        </section>
+
+        <section class="cv-section" id="cv-certifications">
+          <h2 class="cv-section__title mono">الشهادات</h2>
+          <ul class="cv-certs">
+            <li><span>شهادة التعليم المهني</span><span class="mono">2019</span></li>
+            <li><span>شهادة مطوّر الويب المتكامل</span><span class="mono">2020</span></li>
+            <li><span>شهادة CREE-ANSEJ</span><span class="mono">2017</span></li>
+          </ul>
+        </section>
+
+        <section class="cv-section" id="cv-publication">
+          <h2 class="cv-section__title mono">منشورات مختارة</h2>
+          <p class="cv-book">كورونا... الحكاية الكاملة</p>
+          <p class="cv-book__meta" dir="ltr">NoqtaBook, 2020 · ISBN 9789931788256</p>
+          <p class="cv-book" lang="fr"><bdi dir="ltr">La thérapie génique</bdi> <span class="mono" dir="ltr">Mystudies, 2015</span></p>
+          <p class="cv-book" lang="en"><bdi dir="ltr">Unilever in Vietnam: the "Perfect Village"</bdi> <span class="mono" dir="ltr">Mystudies, 2021</span></p>
+          <p class="cv-book" lang="en"><bdi dir="ltr">Levendary Café: the China challenge</bdi> <span class="mono" dir="ltr">Mystudies, 2021</span></p>
+          <p class="cv-book" lang="fr"><bdi dir="ltr">La santé numérique : des libertés en danger ?</bdi> <span class="mono" dir="ltr">Doc-du-juriste, 2022</span></p>
+          <p class="cv-more">مختارات من 28 دراسة حالة ووثيقة بين 2015 و2022. <a class="cv-more__link" href="/ar/publications/">القائمة الكاملة في صفحة المنشورات</a><span class="cv-more__print">القائمة الكاملة في صفحة المنشورات.</span></p>
+        </section>
+      </div>
+    </div>
+
+    <footer class="cv-footer mono">
+      <span>جلال وكيد · السيرة الذاتية</span>
+      <span>الجزائر</span>
+    </footer>
+  </main>
+</CvBase>

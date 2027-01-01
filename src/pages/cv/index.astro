@@ -1,0 +1,225 @@
+---
+export const prerender = true;
+import CvBase from "../../layouts/CvBase.astro";
+import CvTopbar from "../../components/CvTopbar.astro";
+import { Image } from "astro:assets";
+import portrait from "../../assets/portrait.jpg";
+
+const title = "Djalel Oukid · Curriculum Vitae";
+const description = "Curriculum vitae of Djalel Oukid: science teacher, microbial biotechnologist, Linux writer, and open-source developer.";
+const canonical = "https://www.djaleloukid.com/cv/";
+---
+
+<CvBase
+  title={title}
+  description={description}
+  canonical={canonical}
+  lang="en"
+>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <CvTopbar
+  lang="en"
+  brandHref="/"
+  brandLabel="Djalel Oukid, back to the portfolio"
+  navLabel="CV sections"
+  links={[
+    { href: "#cv-profile", label: "Profile" },
+    { href: "#cv-experience", label: "Experience" },
+    { href: "#cv-education", label: "Education" },
+    { href: "#cv-skills", label: "Skills" },
+    { href: "#cv-publication", label: "Publication" },
+    { href: "/publications/", label: "Publications" },
+  ]}
+  altHref="/ar/cv/"
+  pdfHref="/assets/Djalel-Oukid-CV.pdf"
+  pdfLabel="Open PDF"
+/>
+
+  <main class="cv-shell" id="main" tabindex="-1">
+    <section class="cv-hero" aria-labelledby="cv-name">
+      <div class="cv-hero__copy">
+        <h1 id="cv-name">Djalel Oukid<span>.</span></h1>
+        <p class="cv-hero__role">Science teacher, Linux writer, and open-source developer.</p>
+        <p class="cv-hero__intro">Teaching science in Mascara, writing about Linux since 2014, and building small open-source tools for the desktop.</p>
+        <ul class="cv-hero__contact mono">
+          <li><a href="mailto:contact@djaleloukid.com">contact@djaleloukid.com</a></li>
+          <li>Algeria</li>
+        </ul>
+        <div class="cv-hero__actions">
+          <a class="btn btn--primary" href="/assets/Djalel-Oukid-CV.pdf" target="_blank" rel="noopener">
+            Open PDF
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2v8m0 0 3-3m-3 3L5 7M3 13h10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="/">Back to portfolio</a>
+        </div>
+      </div>
+
+      <figure class="cv-hero__photo">
+        <Image src={portrait} alt="Portrait of Djalel Oukid." loading="eager" fetchpriority="high" />
+        <figcaption class="mono">sniper1720</figcaption>
+      </figure>
+    </section>
+
+    <div class="cv-body">
+      <aside class="cv-rail">
+        <section class="cv-section" id="cv-profile">
+          <h2 class="cv-section__title mono">profile</h2>
+          <p>Science teacher and microbial biotechnologist with classroom experience since 2017. Founder and editor of Linux-Tech&More, an independent Linux blog running since 2014, and an open-source developer building small desktop tools in Rust and QML. Master's degree in microbial biotechnology; doctoral training ongoing.</p>
+        </section>
+
+        <section class="cv-section" id="cv-skills">
+          <h2 class="cv-section__title mono">skills</h2>
+          <dl class="cv-skills">
+            <div>
+              <dt>Science</dt>
+              <dd>Teaching, curriculum, science communication</dd>
+            </div>
+            <div>
+              <dt>Linux</dt>
+              <dd>Arch Linux, Hyprland, shell, system administration</dd>
+            </div>
+            <div>
+              <dt>Code</dt>
+              <dd>Rust, Qt / QML, Bash, HTML / CSS, Git, C++</dd>
+            </div>
+            <div>
+              <dt>Words</dt>
+              <dd>Technical writing, documentation, editing</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="cv-section" id="cv-languages">
+          <h2 class="cv-section__title mono">languages</h2>
+          <ul class="cv-languages">
+            <li><span>Arabic</span><span class="mono">native</span></li>
+            <li><span>English</span><span class="mono">fluent</span></li>
+            <li><span>French</span><span class="mono">fluent</span></li>
+          </ul>
+        </section>
+
+        <section class="cv-section" id="cv-links">
+          <h2 class="cv-section__title mono">elsewhere</h2>
+          <ul class="cv-links mono">
+            <li><a href="https://github.com/sniper1720">github.com/sniper1720</a></li>
+            <li><a href="https://www.linkedin.com/in/djaleloukid">linkedin.com/in/djaleloukid</a></li>
+            <li><a href="https://linuxtechmore.com">linuxtechmore.com</a></li>
+            <li><a href="https://www.youtube.com/linuxtechmore">youtube.com/linuxtechmore</a></li>
+          </ul>
+        </section>
+      </aside>
+
+      <div class="cv-main">
+        <section class="cv-section" id="cv-experience">
+          <h2 class="cv-section__title mono">experience</h2>
+          <ol>
+            <li class="cv-item">
+              <div class="cv-item__head">
+                <h3>Science teacher</h3>
+                <span class="cv-item__when mono">2017 → now</span>
+              </div>
+              <p class="cv-item__org">Ministry of National Education, Algeria</p>
+              <p>Teaching science in the Algerian public school system. Planning and delivering lessons, assessing student work, and adapting to different learning styles.</p>
+            </li>
+            <li class="cv-item">
+              <div class="cv-item__head">
+                <h3>Founder and editor</h3>
+                <span class="cv-item__when mono">2014 → now</span>
+              </div>
+              <p class="cv-item__org">Linux-Tech&amp;More</p>
+              <p>Writing, editing, and publishing Linux tutorials, reviews, and news in English. Running the YouTube channel and maintaining the site.</p>
+            </li>
+            <li class="cv-item">
+              <div class="cv-item__head">
+                <h3>Tutor and case-study author</h3>
+                <span class="cv-item__when mono">2019 → 2023</span>
+              </div>
+              <p class="cv-item__org">Oboulo International</p>
+              <p>Authored more than 25 case studies and documents for students and professionals.</p>
+            </li>
+            <li class="cv-item">
+              <div class="cv-item__head">
+                <h3>Medical analysis intern</h3>
+                <span class="cv-item__when mono">2015</span>
+              </div>
+              <p class="cv-item__org">Meslem Tayeb Hospital</p>
+              <p>Practical internship in a hospital laboratory, March and April 2015.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="cv-section" id="cv-education">
+          <h2 class="cv-section__title mono">education</h2>
+          <ul class="cv-edu">
+            <li>
+              <div class="cv-item__head">
+                <h3>Doctoral training in microbial biotechnology</h3>
+                <span class="cv-item__when mono">2019 → now</span>
+              </div>
+              <p class="cv-item__org">Mustapha Stambouli University, Mascara</p>
+            </li>
+            <li>
+              <div class="cv-item__head">
+                <h3>Master of microbial biotechnology</h3>
+                <span class="cv-item__when mono">2012 → 2015</span>
+              </div>
+              <p class="cv-item__org">Mustapha Stambouli University, Mascara</p>
+            </li>
+            <li>
+              <div class="cv-item__head">
+                <h3>Bachelor of microbiology</h3>
+                <span class="cv-item__when mono">2012 → 2015</span>
+              </div>
+              <p class="cv-item__org">Mustapha Stambouli University, Mascara</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="cv-section" id="cv-projects">
+          <h2 class="cv-section__title mono">projects</h2>
+          <ul class="cv-projects">
+            <li>
+              <p class="cv-projects__name">Khushu <span class="mono">Rust</span></p>
+              <p>An all-in-one Muslim app for Linux: prayer times, Quran, and qibla.</p>
+            </li>
+            <li>
+              <p class="cv-projects__name">HyprLTM-Net <span class="mono">Shell</span></p>
+              <p>A lightweight, Rofi-based network manager for Hyprland: Wi-Fi, Ethernet, and VPN.</p>
+            </li>
+            <li>
+              <p class="cv-projects__name">Mawaqit <span class="mono">Rust</span></p>
+              <p>Islamic prayer times for Rust, with high-latitude and polar-region support.</p>
+            </li>
+          </ul>
+          <p class="cv-projects__more mono"><a href="https://github.com/sniper1720">More at github.com/sniper1720</a></p>
+        </section>
+
+        <section class="cv-section" id="cv-certifications">
+          <h2 class="cv-section__title mono">certifications</h2>
+          <ul class="cv-certs">
+            <li><span>Professional Teaching Certification</span><span class="mono">2019</span></li>
+            <li><span>Full Stack Developer Certification</span><span class="mono">2020</span></li>
+            <li><span>CREE-ANSEJ Certification</span><span class="mono">2017</span></li>
+          </ul>
+        </section>
+
+        <section class="cv-section" id="cv-publication">
+          <h2 class="cv-section__title mono">selected publications</h2>
+          <p class="cv-book">Corona… The Whole Story <span class="mono">Arabic edition</span></p>
+          <p class="cv-book__meta">NoqtaBook, 2020 · ISBN 9789931788256</p>
+          <p class="cv-book" lang="fr">La thérapie génique <span class="mono">Mystudies, 2015</span></p>
+          <p class="cv-book" lang="en">Unilever in Vietnam: the "Perfect Village" <span class="mono">Mystudies, 2021</span></p>
+          <p class="cv-book" lang="en">Levendary Café: the China challenge <span class="mono">Mystudies, 2021</span></p>
+          <p class="cv-book" lang="fr">La santé numérique : des libertés en danger ? <span class="mono">Doc-du-juriste, 2022</span></p>
+          <p class="cv-more">Selected from 28 case studies and documents, 2015 to 2022. <a class="cv-more__link" href="/publications/">Full list on the publications page</a><span class="cv-more__print">Full list on the publications page.</span></p>
+        </section>
+      </div>
+    </div>
+
+    <footer class="cv-footer mono">
+      <span>Djalel Oukid · Curriculum Vitae</span>
+      <span>Algeria</span>
+    </footer>
+  </main>
+</CvBase>

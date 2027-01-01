@@ -1,0 +1,96 @@
+---
+export const prerender = true;
+import Base from "../../../layouts/Base.astro";
+import Header from "../../../components/Header.astro";
+import Footer from "../../../components/Footer.astro";
+
+const title = "المنشورات ودراسات الحالة · جلال وكيد";
+const description = "أوراق ودراسات حالة ووثائق لجلال وكيد على Mystudies وDoc-du-juriste، من 2015 إلى 2022: علوم الحياة، الأعمال، الاقتصاد، والمجتمع.";
+const canonical = "https://www.djaleloukid.com/ar/publications/";
+---
+
+<Base
+  title={title}
+  description={description}
+  canonical={canonical}
+  lang="ar"
+  htmlClass="ar-page"
+  skipLabel="تخطَّ إلى المحتوى"
+>
+  <Header
+  lang="ar"
+  brandHref="/ar/"
+  brandLabel="جلال وكيد، العودة إلى الموقع"
+  navLabel="الصفحات"
+  links={[
+    { href: "/ar/", label: "الرئيسية" },
+    { href: "/ar/cv/", label: "السيرة الذاتية" },
+    { href: "/ar/#contact", label: "التواصل" },
+  ]}
+  altHref="/publications/"
+  langLabel="اللغة"
+/>
+
+  <main id="main" tabindex="-1">
+    <section class="hero hero--page" id="top" aria-labelledby="pub-title">
+      <div class="shell">
+        <h1 class="hero__name" id="pub-title">المنشورات.</h1>
+        <p class="hero__intro">دراسات حالة وأوراق ووثائق كُتبت بين 2015 و2022 لـ Mystudies وDoc-du-juriste. تمتد من العلاج الجيني وعلم الأحياء الدقيقة إلى استراتيجية الأعمال والاقتصاد والمجتمع الرقمي. تظهر العناوين كما نُشرت، بالفرنسية أو الإنجليزية.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="g-science">
+      <div class="shell">
+        <h2 id="g-science">علوم الحياة والصحة</h2>
+        <ul>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">La santé numérique : des libertés en danger ?</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">26 Mar 2022</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Doc-du-juriste · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Cas clinique : syndrome cardio-rénal (SCR) d'un patient âgé</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">13 May 2021</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Fiche et schéma sur les réactions immunitaires à médiation humorale</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">8 Apr 2021</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Impact d'un lait commercial sur le développement de...</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">18 Nov 2016</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Présentation de la bactérie Burkholderia pseudomallei</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">22 Sep 2016</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">La flore d'altération des boissons gazeuses</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">30 Dec 2015</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">La thérapie génique</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">17 Dec 2015</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="g-business">
+      <div class="shell">
+        <h2 id="g-business">الأعمال والإدارة والاقتصاد</h2>
+        <ul>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">L'impact de l'épidémie de COVID sur les PME du tourisme français</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">18 May 2022</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Le rôle des ressources humaines dans la gestion et l'évolution de l'entreprise</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">24 Apr 2022</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="en">What is employee satisfaction, and the role of human resources</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">9 Dec 2021</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · EN</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Comment la destination Dubaï s'est imposée en tant que marque</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">26 Sep 2021</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Quel est l'impact de l'économie numérique sur les activités des PME ?</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">21 Jun 2021</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Problématique rencontrée par des PME et stratégies mises en place (Belgium)</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">28 May 2021</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="en">Unilever in Vietnam: the "Perfect Village"</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">8 May 2021</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · EN</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="en">Levendary Café: the China challenge</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">22 Apr 2021</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · EN</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Analyse SWOT : Intel</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">31 Mar 2021</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Analyse PESTEL : Signal (messaging app)</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">9 Mar 2021</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="en">Mass consumption and crisis situation, in parallel with the coronavirus</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">15 Feb 2021</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · EN</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Le business model d'une start-up : Airbnb</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">7 Feb 2021</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Défendre son projet de création d'entreprise : peintre décorateur</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">17 Dec 2020</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Etude de fusion : Star Alliance</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">29 Nov 2020</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Extrait d'un business plan pour une entreprise de conseil en Savoie</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">6 Nov 2020</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">La stratégie de Coca-Cola dans le monde</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">18 Oct 2020</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Analyse SWOT : Pepsi</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">29 Sep 2020</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">La problématique marketing et la stratégie commerciale d'Orange</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">22 Sep 2020</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">La chaîne logistique du pétrole : du gisement à la station-service</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">9 Sep 2020</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="g-society">
+      <div class="shell">
+        <h2 id="g-society">المجتمع والتاريخ والقانون</h2>
+        <ul>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Le rôle de la société civile dans la prévention de la violence en Colombie</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">27 Aug 2021</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+          <li class="record"><p class="record__what"><span dir="ltr" lang="fr">Histoire des sociétés et humanités : la méthode employée à Madagascar</span></p><p class="record__when mono"><bdi dir="ltr" lang="en">14 Dec 2020</bdi></p><p class="record__where"><bdi dir="ltr" lang="en">Mystudies · FR</bdi></p></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <Footer lang="ar" />
+</Base>

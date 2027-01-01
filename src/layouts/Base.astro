@@ -1,0 +1,72 @@
+---
+import "../styles/styles.css";
+
+interface Props {
+  title: string;
+  description: string;
+  canonical: string;
+  lang?: "en" | "ar";
+  htmlClass?: string;
+  skipLabel?: string;
+  alternates?: boolean;
+  og?: { title: string; description: string; locale?: string };
+}
+
+const {
+  title,
+  description,
+  canonical,
+  lang = "en",
+  htmlClass = "",
+  skipLabel = "Skip to content",
+  alternates = true,
+  og,
+} = Astro.props;
+
+const canonicalPath = new URL(canonical).pathname;
+const englishPath = canonicalPath.replace(/^\/ar(?=\/|$)/, "") || "/";
+const arabicPath = englishPath === "/" ? "/ar/" : `/ar${englishPath}`;
+---
+
+<!doctype html>
+<html lang={lang} dir={lang === "ar" ? "rtl" : undefined} class={htmlClass || undefined}>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{title}</title>
+    <meta name="description" content={description}>
+    <meta name="author" content="Djalel Oukid">
+    <meta name="color-scheme" content="light dark">
+    <script is:inline src="/theme-init.js"></script>
+    <link rel="icon" href="/assets/favicon.ico" sizes="16x16 32x32">
+    <link rel="canonical" href={canonical}>
+    {
+      alternates && (
+        <>
+          <link rel="alternate" hreflang="en" href={englishPath} />
+          <link rel="alternate" hreflang="ar" href={arabicPath} />
+        </>
+      )
+    }
+    {
+      og && (
+        <>
+          <meta property="og:type" content="profile" />
+          <meta property="og:title" content={og.title} />
+          <meta property="og:description" content={og.description} />
+          <meta property="og:url" content={canonical} />
+          {og.locale && <meta property="og:locale" content={og.locale} />}
+          <meta property="og:image" content="https://www.djaleloukid.com/assets/og.png" />
+          <meta name="twitter:card" content="summary_large_image" />
+        </>
+      )
+    }
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{skipLabel}</a>
+    <slot />
+    <script is:inline src="/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,93 @@
+---
+export const prerender = true;
+import Base from "../../layouts/Base.astro";
+import Header from "../../components/Header.astro";
+import Footer from "../../components/Footer.astro";
+
+const title = "Publications and case studies · Djalel Oukid";
+const description = "Papers, case studies, and documents by Djalel Oukid on Mystudies and Doc-du-juriste, 2015 to 2022: life sciences, business, economics, and society.";
+const canonical = "https://www.djaleloukid.com/publications/";
+---
+
+<Base
+  title={title}
+  description={description}
+  canonical={canonical}
+  lang="en"
+>
+  <Header
+  lang="en"
+  brandHref="/"
+  brandLabel="Djalel Oukid, back to the portfolio"
+  navLabel="Pages"
+  links={[
+    { href: "/", label: "Portfolio" },
+    { href: "/cv/", label: "CV" },
+    { href: "/#contact", label: "Contact" },
+  ]}
+  altHref="/ar/publications/"
+/>
+
+  <main id="main" tabindex="-1">
+    <section class="hero hero--page" id="top" aria-labelledby="pub-title">
+      <div class="shell">
+        <h1 class="hero__name" id="pub-title">Publications.</h1>
+        <p class="hero__intro">Case studies, papers, and documents written between 2015 and 2022 for Mystudies and Doc-du-juriste. They run from gene therapy and microbiology to business strategy, economics, and digital society. Titles appear as published, in French or English.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="g-science">
+      <div class="shell">
+        <h2 id="g-science">Life sciences and health</h2>
+        <ul>
+          <li class="record"><p class="record__what"><span lang="fr">La santé numérique : des libertés en danger ?</span></p><p class="record__when mono">26 Mar 2022</p><p class="record__where">Doc-du-juriste · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Cas clinique : syndrome cardio-rénal (SCR) d'un patient âgé</span></p><p class="record__when mono">13 May 2021</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Fiche et schéma sur les réactions immunitaires à médiation humorale</span></p><p class="record__when mono">8 Apr 2021</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Impact d'un lait commercial sur le développement de...</span></p><p class="record__when mono">18 Nov 2016</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Présentation de la bactérie Burkholderia pseudomallei</span></p><p class="record__when mono">22 Sep 2016</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">La flore d'altération des boissons gazeuses</span></p><p class="record__when mono">30 Dec 2015</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">La thérapie génique</span></p><p class="record__when mono">17 Dec 2015</p><p class="record__where">Mystudies · FR</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="g-business">
+      <div class="shell">
+        <h2 id="g-business">Business, management, and economics</h2>
+        <ul>
+          <li class="record"><p class="record__what"><span lang="fr">L'impact de l'épidémie de COVID sur les PME du tourisme français</span></p><p class="record__when mono">18 May 2022</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Le rôle des ressources humaines dans la gestion et l'évolution de l'entreprise</span></p><p class="record__when mono">24 Apr 2022</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="en">What is employee satisfaction, and the role of human resources</span></p><p class="record__when mono">9 Dec 2021</p><p class="record__where">Mystudies · EN</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Comment la destination Dubaï s'est imposée en tant que marque</span></p><p class="record__when mono">26 Sep 2021</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Quel est l'impact de l'économie numérique sur les activités des PME ?</span></p><p class="record__when mono">21 Jun 2021</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Problématique rencontrée par des PME et stratégies mises en place (Belgium)</span></p><p class="record__when mono">28 May 2021</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="en">Unilever in Vietnam: the "Perfect Village"</span></p><p class="record__when mono">8 May 2021</p><p class="record__where">Mystudies · EN</p></li>
+          <li class="record"><p class="record__what"><span lang="en">Levendary Café: the China challenge</span></p><p class="record__when mono">22 Apr 2021</p><p class="record__where">Mystudies · EN</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Analyse SWOT : Intel</span></p><p class="record__when mono">31 Mar 2021</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Analyse PESTEL : Signal (messaging app)</span></p><p class="record__when mono">9 Mar 2021</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="en">Mass consumption and crisis situation, in parallel with the coronavirus</span></p><p class="record__when mono">15 Feb 2021</p><p class="record__where">Mystudies · EN</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Le business model d'une start-up : Airbnb</span></p><p class="record__when mono">7 Feb 2021</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Défendre son projet de création d'entreprise : peintre décorateur</span></p><p class="record__when mono">17 Dec 2020</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Etude de fusion : Star Alliance</span></p><p class="record__when mono">29 Nov 2020</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Extrait d'un business plan pour une entreprise de conseil en Savoie</span></p><p class="record__when mono">6 Nov 2020</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">La stratégie de Coca-Cola dans le monde</span></p><p class="record__when mono">18 Oct 2020</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Analyse SWOT : Pepsi</span></p><p class="record__when mono">29 Sep 2020</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">La problématique marketing et la stratégie commerciale d'Orange</span></p><p class="record__when mono">22 Sep 2020</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">La chaîne logistique du pétrole : du gisement à la station-service</span></p><p class="record__when mono">9 Sep 2020</p><p class="record__where">Mystudies · FR</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="g-society">
+      <div class="shell">
+        <h2 id="g-society">Society, history, and law</h2>
+        <ul>
+          <li class="record"><p class="record__what"><span lang="fr">Le rôle de la société civile dans la prévention de la violence en Colombie</span></p><p class="record__when mono">27 Aug 2021</p><p class="record__where">Mystudies · FR</p></li>
+          <li class="record"><p class="record__what"><span lang="fr">Histoire des sociétés et humanités : la méthode employée à Madagascar</span></p><p class="record__when mono">14 Dec 2020</p><p class="record__where">Mystudies · FR</p></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <Footer lang="en" />
+</Base>

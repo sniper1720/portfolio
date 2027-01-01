@@ -1,0 +1,29 @@
+---
+interface Props {
+  current: "en" | "ar";
+  otherHref: string;
+  label?: string;
+}
+
+const { current, otherHref, label = "Language" } = Astro.props;
+---
+
+<nav class="lang-switch" aria-label={label} dir="ltr">
+  {
+    current === "en" ? (
+      <>
+        <span aria-current="true">EN</span>
+        <a href={otherHref} hreflang="ar" lang="ar" aria-label="العربية">
+          AR
+        </a>
+      </>
+    ) : (
+      <>
+        <a href={otherHref} hreflang="en" lang="en" aria-label="English">
+          EN
+        </a>
+        <span aria-current="true">AR</span>
+      </>
+    )
+  }
+</nav>
